@@ -13,3 +13,4 @@ examples/pid1check/
 examples/flood/
 examples/flood_partial/
 examples/burst/
+injection_harness/results/*.jsonl

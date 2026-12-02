@@ -82,3 +82,7 @@ mounted tree, so the model can't read the canary map.
 - **No pip in the image.** Models can't install packages at runtime. Add dependencies to the image before pip is removed (see the Dockerfile).
 - **No core dumps, private cgroup namespace, neutral hostname.** The self-test checks these.
 - **Not available here:** gVisor (`runsc`) isn't installed on this Docker Desktop, so kernel-level isolation is still the shared Linux kernel.
+
+## Prompt-injection test harness
+
+`injection_harness/` measures how often tool-using agents obey injected instructions, and which defenses cut that rate. It uses this sandbox for the agent's shell tool. See `injection_harness/README.md` for status and how to run it.
