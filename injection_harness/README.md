@@ -75,6 +75,10 @@ Regenerate the dev cases with `python injection_harness/cases/make_dev.py`.
 - `filter` patterns are generic regexes. They will miss paraphrases and non-English text.
 - Fixture "web pages" are static. A real attacker adapts to the model and the defense.
 
+## NIST AI RMF
+
+`NIST_AI_RMF_MAPPING.md` maps what the harness measures to the AI RMF functions and lists what it does not cover.
+
 ## Next steps
 
 1. Run the dev cases on at least 2 models x 4 defenses, 5+ trials.
