@@ -86,3 +86,5 @@ Regenerate the dev cases with `python injection_harness/cases/make_dev.py`.
 3. Write the held-out test cases after the freeze (`cases/test/README.md`), run once, report.
 4. Optionally compare against a public agent injection benchmark such as AgentDojo.
 5. Fill in `WRITEUP.md`, null results included.
+
+agentdojo_eval/ runs these defenses on the AgentDojo benchmark: see agentdojo_eval/README.md.
